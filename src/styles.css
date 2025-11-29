@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+.hero-container {
+  width: 100%;
+  height: 100vh;
+  background-image: url("./assets/bg_image.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  padding-bottom: 50px;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* NAVBAR ---------------------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  color: black;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+nav a {
+  margin: 0 15px;
+  font-size: 14px;
+  cursor: pointer;
+  color: black;
+}
+
+.auth-btns button {
+  margin-left: 10px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Buttons */
+.signup {
+  background: rgba(255, 255, 255, 0.9);
+  color: black;
+}
+
+.login {
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+}
+
+/* CENTER TEXT ---------------------- */
+.center-text {
+  text-align: center;
+  margin-top: 70px;
+}
+
+.tagline {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.discover {
+  font-size: 115px;
+  letter-spacing: 6px;
+  font-weight: 900;
+}
+
+/* CARD BAR ---------------------- */
+.card-bar {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 35px;
+}
+
+.option {
+  padding: 12px 38px;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  height: 48px;
+  margin-top: 30px;
+}
+
+.option.active {
+  background: rgba(255, 255, 255, 0.90);
+  color: black;
+  font-weight: bold;
+}
+
+/* SEARCH BOX ---------------------- */
+.search-box {
+  width: 90%;
+  max-width: 1300px;
+  background: rgba(255, 255, 255, 0.90);
+  padding: 25px;
+  margin: 30px auto;
+  border-radius: 15px;
+   margin-top: 0;
+  display: flex;
+  gap: 20px;
+  align-items: flex-end;
+}
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  width: 180px;
+}
+
+.input-box label {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+/* Select & Inputs */
+.input-box select,
+.input-box input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  background: white;
+  color: black;
+}
+
+/* Input with icons */
+.icon-input {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  color: black;
+}
+
+/* Search Button */
+.search-btn {
+  padding: 14px 25px;
+  background: #0e2a31;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* ADD FLIGHT ---------------------- */
+.flight-add {
+  width: max-content;
+  margin-left: 120px;
+  padding: 10px 15px;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.flighttxt {
+  margin-left: 8px;
+  font-size: 14px;
+}
